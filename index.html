@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ora per ora</title>
+<meta name="description" content="Le ore di sci di fondo e di ristorante, sempre aggiornate, con export Excel pronto per la scuola sci.">
+<meta name="theme-color" content="#121210" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F0" media="(prefers-color-scheme: light)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ora per ora">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Sezioni"></nav>
+  <div class="col">
+    <main id="main" aria-live="polite"></main>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Sezioni"></nav>
+  </div>
+</div>
+<button class="fab" id="fab" hidden aria-label="Nuova voce">+</button>
+<div id="sheetHost"></div>
+<div id="modalHost"></div>
+<div id="toastHost" aria-hidden="false"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
